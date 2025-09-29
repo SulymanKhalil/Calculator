@@ -1,0 +1,65 @@
+.buttons-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.buttons-section button {
+    background: rgba(250, 250, 250, 0.1);
+    border: none;
+    border-radius: 12px;
+    padding: 18px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #FAFAFA;
+    cursor: pointer;
+    transition: background 0.25s ease-in-out;
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.05),
+        0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover → only color change */
+.buttons-section button:hover {
+    background: rgba(249, 115, 22, 0.8);
+    /* Burnt Orange */
+}
+
+/* Active (click effect remains same) */
+.buttons-section button:active {
+    transform: translateY(0);
+    background: rgba(249, 115, 22, 1);
+}
+
+/* Operator Buttons (orange) */
+button:nth-child(4n),
+button:last-child {
+    background: rgba(249, 115, 22, 0.6);
+}
+
+button:nth-child(4n):hover,
+button:last-child:hover {
+    background: rgba(249, 115, 22, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .buttons-section button {
+        font-size: 1rem;
+        padding: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .buttons-section button {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .buttons-section button {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+}

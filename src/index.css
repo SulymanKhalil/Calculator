@@ -1,0 +1,78 @@
+/* Global Reset & Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #2C2C34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #FAFAFA;
+}
+
+/* Calculator Container */
+.App {
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(44, 44, 52, 0.6);
+    backdrop-filter: blur(15px) saturate(150%);
+    -webkit-backdrop-filter: blur(15px) saturate(150%);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* No hover zoom for calculator */
+.App:hover {
+    transform: none;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+    .App {
+        width: 380px;
+    }
+}
+
+@media (max-width: 992px) {
+    .App {
+        width: 340px;
+    }
+}
+
+@media (max-width: 768px) {
+    .App {
+        width: 300px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .App {
+        width: 270px;
+    }
+}
+
+@media (max-width: 480px) {
+    .App {
+        width: 240px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .App {
+        width: 220px;
+        padding: 10px;
+    }
+}
