@@ -11,6 +11,7 @@ function App() {
       setValue("0")
     } else if (btn === "=") {
       try {
+        // eslint-disable-next-line no-eval
         setValue(eval(value).toString())
       } catch {
         setValue("Syntax Error")
